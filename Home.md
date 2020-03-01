@@ -5,3 +5,9 @@ Hi I'm, MrBarramundi and this is my mod!
 ### What is this mod:
 A mod full of stuff I wanted to make and could figure out how to make.
 
+Not much as of now but set your status to Watching and you will get notified of new releases!
+
+Currently I'm focusing on MC improvements/ refining while I learn how to do more modding stuff!
+***
+### Leaving Feedback/ Suggestions:
+Go to the "Issues" tab and add a "New issue" and add suggestions on things I can add to the mod and I'll do my best!
