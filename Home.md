@@ -1,4 +1,5 @@
 # Welcome to the MrBsMod-1.15.2 wiki!
+Newest release version: [0.1.0](https://github.com/MrBarramundi/MrBsMod-1.15.2/releases/tag/V0.1.0)
 
 Hi I'm, MrBarramundi and this is my mod!
 
