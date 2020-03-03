@@ -11,4 +11,4 @@ Not much as of now but set your status to Watching and you will get notified of 
 Currently I'm focusing on MC improvements/ refining while I learn how to do more modding stuff!
 ***
 ### Leaving Feedback/ Suggestions:
-Go to the "Issues" tab and add a "New issue" and add suggestions on things I can add to the mod and I'll do my best!
+If you have any [issues](https://github.com/MrBarramundi/MrBsMod-1.15.2/issues) let me know and I'll try to fix them as soon as possible! Also if you have any feedback or suggestions for things you want to see added [click here!](https://github.com/MrBarramundi/MrBsMod-1.15.2/issues/new)
